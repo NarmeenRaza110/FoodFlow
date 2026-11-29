@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodFlow | Good Food, Smart Spending</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">foodflow<span>.</span></a>
+
+    <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="menu.html">Explore Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="tracking.html">Track Order</a>
+        <a href="cart.html">My Cart</a>
+    </nav>
+
+    <a href="cart.html" class="cart-nav">
+        My Cart <span>→</span>
+    </a>
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="eyebrow">
+                <span class="eyebrow-dot"></span>
+                GOOD FOOD, SMART SPENDING
+            </div>
+
+            <h1>
+                A little taste<br>
+                of <span>happiness.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover delicious meals that fit your budget.
+                No overspending, no compromises. Just food you love.
+            </p>
+
+            <div class="hero-actions">
+                <a href="menu.html" class="primary-button">
+                    Explore the menu <span>→</span>
+                </a>
+                <a href="#budget" class="text-button">
+                    Find by budget
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <span>✦</span> Your Budget. Your Food. Your Choice.
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900"
+                    alt="Delicious freshly prepared burger">
+            </div>
+            <div class="hero-sticker">
+                <span>GOOD FOOD</span>
+                <strong>GOOD<br>MOOD.</strong>
+                <span>✳</span>
+            </div>
+            <div class="hero-caption">
+                <span>01 / FOOD THAT FITS YOU</span>
+                <span>Karachi, Pakistan</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="budget-section" id="budget">
+        <div class="budget-content">
+            <div>
+                <p class="eyebrow">YOUR MONEY, YOUR RULES</p>
+                <h2>What's your <span>budget?</span></h2>
+                <p>Tell us how much you want to spend. We'll find the food.</p>
+            </div>
+
+            <div class="budget-form">
+                <div class="budget-input-wrap">
+                    <span>Rs.</span>
+                    <input
+                        type="number"
+                        id="budgetInput"
+                        placeholder="Enter amount"
+                        min="1">
+                </div>
+                <button id="findButton" class="primary-button">
+                    Find my food →
+                </button>
+            </div>
+            <p id="budgetMessage" class="message"></p>
+        </div>
+        <div class="budget-decoration">✳</div>
+    </section>
+
+    <section class="categories-section">
+        <div class="section-top">
+            <div>
+                <p class="eyebrow">A WORLD OF FLAVOUR</p>
+                <h2>What are you craving?</h2>
+            </div>
+            <a href="menu.html" class="text-button">View all food →</a>
+        </div>
+
+        <div class="category-grid">
+            <a href="menu.html?category=Burger" class="category-card">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+                </div>
+                <div class="category-info">
+                    <h3>Burgers</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
+
+            <a href="menu.html?category=Pizza" class="category-card">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+                </div>
+                <div class="category-info">
+                    <h3>Pizza</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
+
+            <a href="menu.html?category=Sandwich" class="category-card">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500" alt="Sandwich">
+                </div>
+                <div class="category-info">
+                    <h3>Sandwiches</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
+
+            <a href="menu.html?category=Sides" class="category-card">
+                <div class="category-image">
+                    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500" alt="French fries">
+                </div>
+                <div class="category-info">
+                    <h3>Sides & More</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="feature-section">
+        <div class="feature-visual">
+            <div class="feature-emoji">🍽️</div>
+            <span class="feature-label">THE FOODFLOW DIFFERENCE</span>
+        </div>
+
+        <div class="feature-content">
+            <p class="eyebrow">A SMARTER WAY TO EAT</p>
+            <h2>Great food.<br><span>Better decisions.</span></h2>
+            <p>
+                FoodFlow puts you in control. Set your budget,
+                discover affordable meals and build an order
+                that works for your pocket.
+            </p>
+
+            <div class="feature-points">
+                <div><span>01</span> Set your own budget</div>
+                <div><span>02</span> Discover affordable meals</div>
+                <div><span>03</span> Order without overspending</div>
+            </div>
+
+            <a href="menu.html" class="primary-button">Discover FoodFlow →</a>
+        </div>
+    </section>
+
+    <section class="closing-section">
+        <p class="eyebrow">YOUR NEXT FAVOURITE MEAL AWAITS</p>
+        <h2>Eat what you love.<br><span>Spend what you choose.</span></h2>
+        <a href="menu.html" class="primary-button">Let's explore →</a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-top">
+        <div>
+            <a href="index.html" class="logo">foodflow<span>.</span></a>
+            <p>Your Budget. Your Food. Your Choice.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="cart.html">Cart</a>
+            <a href="tracking.html">Track Order</a>
+            <a href="admin.html">Admin Demo</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 FoodFlow. All rights reserved.</span>
+        <span>Made with care in Karachi.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
