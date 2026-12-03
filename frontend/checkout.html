@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | FoodFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <div class="container nav-inner">
+        <a href="index.html" class="logo">foodflow<span>.</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="tracking.html">Track Order</a>
+            <a href="admin.html">Admin</a>
+            <a href="dsa-lab.html">DSA Lab</a>
+            <a href="about.html">About</a>
+        </nav>
+        <a href="cart.html" class="btn btn-primary btn-sm">Cart (<span class="cart-count">0</span>)</a>
+    </div>
+</header>
+
+<main class="container section">
+    <div class="section-header">
+        <div>
+            <h2>Checkout</h2>
+            <p>Complete your delivery details to place your order</p>
+        </div>
+    </div>
+
+    <div class="grid-3" style="grid-template-columns: 1.2fr 0.8fr;">
+        <form class="panel" id="checkoutForm" style="display:flex; flex-direction:column; gap:14px;">
+            <label>Full Name <input type="text" id="custName" class="input" required placeholder="e.g. Ali Hassan" style="width:100%;margin-top:4px;"></label>
+            <label>Phone Number <input type="text" id="custPhone" class="input" required placeholder="e.g. 0300-1234567" style="width:100%;margin-top:4px;"></label>
+            <label>Delivery Address <textarea id="custAddress" class="input" required rows="2" placeholder="House / Street / Block" style="width:100%;margin-top:4px;"></textarea></label>
+            <label>Karachi Area (Dijkstra Graph Node)
+                <select id="custArea" class="input" style="width:100%;margin-top:4px;">
+                    <option value="DHA">DHA</option>
+                    <option value="Clifton">Clifton</option>
+                    <option value="Saddar">Saddar</option>
+                    <option value="Gulshan">Gulshan</option>
+                    <option value="Bahadurabad">Bahadurabad</option>
+                </select>
+            </label>
+            <div id="checkoutMsg" style="color:var(--danger);font-weight:600;"></div>
+            <button type="submit" class="btn btn-primary">Place Order →</button>
+        </form>
+
+        <div class="panel">
+            <h3 style="margin-bottom:12px;">Order Summary</h3>
+            <div id="summaryItems"></div>
+            <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
+            <div style="display:flex;justify-content:space-between;font-weight:800;font-size:1.15rem;">
+                <span>Total</span>
+                <span id="summaryTotal">PKR 0</span>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

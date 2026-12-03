@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Laboratory | FoodFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <div class="container nav-inner">
+        <a href="index.html" class="logo">foodflow<span>.</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="tracking.html">Track Order</a>
+            <a href="admin.html">Admin</a>
+            <a class="active" href="dsa-lab.html">DSA Lab</a>
+            <a href="about.html">About</a>
+        </nav>
+        <a href="cart.html" class="btn btn-primary btn-sm">Cart (<span class="cart-count">0</span>)</a>
+    </div>
+</header>
+
+<main class="container section">
+    <div class="section-header">
+        <div>
+            <h2>Java DSA Laboratory</h2>
+            <p>Interactive demonstration of all Data Structures & Algorithms executed on the Java backend</p>
+        </div>
+    </div>
+
+    <!-- 1. Sorting Algorithms -->
+    <div class="panel">
+        <h3>1. Sorting Algorithms (8 Algorithms + External File Sort)</h3>
+        <div class="controls-bar" style="margin-top:12px;">
+            <select id="sortAlgo">
+                <option value="bubble">Bubble Sort</option>
+                <option value="insertion">Insertion Sort</option>
+                <option value="merge">Merge Sort</option>
+                <option value="quick">Quick Sort</option>
+                <option value="radix">Radix Sort</option>
+                <option value="shell">Shell Sort</option>
+                <option value="bucket">Bucket Sort</option>
+                <option value="external">External Sort (Temp File Chunks)</option>
+            </select>
+            <select id="sortOrder">
+                <option value="asc">Ascending</option>
+                <option value="desc">Descending</option>
+            </select>
+            <input type="text" id="sortInput" class="input" value="450, 180, 900, 300, 650, 220, 1150, 80" style="flex:1;">
+            <button class="btn btn-outline btn-sm" id="randomDataBtn">Randomize</button>
+            <button class="btn btn-primary btn-sm" id="runSortBtn">Run Sort</button>
+        </div>
+        <pre class="code-box" id="sortOutput">Click "Run Sort" to execute on Java backend...</pre>
+    </div>
+
+    <!-- 2. BST vs AVL & HashTable -->
+    <div class="grid-3" style="grid-template-columns: 1fr 1fr;">
+        <div class="panel">
+            <h3>2. BST vs AVL Tree (Price Indexing)</h3>
+            <button class="btn btn-primary btn-sm" id="loadTreesBtn" style="margin-top:10px;">Inspect Trees</button>
+            <pre class="code-box" id="treeOutput">Click "Inspect Trees"...</pre>
+        </div>
+        <div class="panel">
+            <h3>3. Custom HashTable (Separate Chaining)</h3>
+            <button class="btn btn-primary btn-sm" id="loadHashBtn" style="margin-top:10px;">Inspect HashTable</button>
+            <pre class="code-box" id="hashOutput">Click "Inspect HashTable"...</pre>
+        </div>
+    </div>
+
+    <!-- 3. Graph: Dijkstra & MST -->
+    <div class="grid-3" style="grid-template-columns: 1fr 1fr;">
+        <div class="panel">
+            <h3>4. Dijkstra Shortest Delivery Route</h3>
+            <div style="display:flex;gap:10px;margin-top:10px;">
+                <select id="routeArea" class="input" style="flex:1;">
+                    <option value="DHA">DHA</option>
+                    <option value="Clifton">Clifton</option>
+                    <option value="Saddar">Saddar</option>
+                    <option value="Gulshan">Gulshan</option>
+                    <option value="Bahadurabad">Bahadurabad</option>
+                </select>
+                <button class="btn btn-primary btn-sm" id="runDijkstraBtn">Find Route</button>
+            </div>
+            <pre class="code-box" id="dijkstraOutput">Select destination and click "Find Route"...</pre>
+        </div>
+        <div class="panel">
+            <h3>5. Minimum Spanning Tree (Kruskal & Prim)</h3>
+            <button class="btn btn-primary btn-sm" id="runMstBtn" style="margin-top:10px;">Compute MST</button>
+            <pre class="code-box" id="mstOutput">Click "Compute MST"...</pre>
+        </div>
+    </div>
+
+    <!-- 4. Huffman Coding -->
+    <div class="panel">
+        <h3>6. Huffman Coding (Lossless Compression)</h3>
+        <div style="display:flex;gap:10px;margin-top:10px;">
+            <input type="text" id="huffmanInput" class="input" value="FOODFLOW KARACHI DELIVERY" style="flex:1;">
+            <button class="btn btn-primary btn-sm" id="runHuffmanBtn">Compress & Decode</button>
+        </div>
+        <pre class="code-box" id="huffmanOutput">Click "Compress & Decode"...</pre>
+    </div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/dsa-lab.js"></script>
+</body>
+</html>

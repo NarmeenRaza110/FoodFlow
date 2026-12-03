@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | FoodFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <div class="container nav-inner">
+        <a href="index.html" class="logo">foodflow<span>.</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a class="active" href="menu.html">Menu</a>
+            <a href="tracking.html">Track Order</a>
+            <a href="admin.html">Admin</a>
+            <a href="dsa-lab.html">DSA Lab</a>
+            <a href="about.html">About</a>
+        </nav>
+        <a href="cart.html" class="btn btn-primary btn-sm">Cart (<span class="cart-count">0</span>)</a>
+    </div>
+</header>
+
+<main class="container section">
+    <div class="section-header">
+        <div>
+            <h2>Explore Menu</h2>
+            <p>Filter by restaurant, category, budget, or sort by price</p>
+        </div>
+    </div>
+
+    <div class="controls-bar">
+        <input type="text" id="searchInput" class="input" placeholder="Search food..." style="flex: 1; min-width: 180px;">
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+        </select>
+        <input type="number" id="budgetFilter" class="input" placeholder="Max Budget (PKR)" min="0" style="width: 170px;">
+        <select id="sortSelect">
+            <option value="default">Sort: Default</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A to Z</option>
+        </select>
+        <button class="btn btn-primary btn-sm" id="applyFiltersBtn">Apply</button>
+    </div>
+
+    <div class="grid-4" id="menuGrid"></div>
+</main>
+
+<footer class="footer">
+    <div class="container">FoodFlow — Smart Food Ordering & Delivery System</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
