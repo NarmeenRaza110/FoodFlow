@@ -52,7 +52,7 @@ public class SampleData {
         pizzaPoint.addFoodItem(new FoodItem(402, "Pepperoni Feast Pizza (M)", "Classic beef pepperoni with rich marinara sauce.", "Pizza", 1100, 4, "Pizza Point",
             "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=600"));
         pizzaPoint.addFoodItem(new FoodItem(403, "Cheesy Garlic Bread", "Toasted baguette slices with mozzarella and herbs.", "Sides", 290, 4, "Pizza Point",
-            "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=600"));
+            "https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?w=600"));
         pizzaPoint.addFoodItem(new FoodItem(404, "Single Pizza Slice", "Hot cheesy slice for quick cravings.", "Pizza", 250, 4, "Pizza Point",
             "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"));
 
