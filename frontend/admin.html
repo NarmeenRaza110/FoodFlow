@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | FoodFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <div class="container nav-inner">
+        <a href="index.html" class="logo">foodflow<span>.</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="tracking.html">Track Order</a>
+            <a class="active" href="admin.html">Admin</a>
+        </nav>
+        <a href="cart.html" class="btn btn-primary btn-sm">Cart (<span class="cart-count">0</span>)</a>
+    </div>
+</header>
+
+<main class="container section">
+    <div class="section-header">
+        <div>
+            <h2>Admin Dashboard</h2>
+            <p>Manage orders, FIFO queue processing, riders, and menu items</p>
+        </div>
+        <button class="btn btn-primary btn-sm" id="processQueueBtn">Process Next Pending Order (Queue)</button>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card"><div class="stat-label">Total Orders</div><div class="stat-value" id="statTotal">0</div></div>
+        <div class="stat-card"><div class="stat-label">Placed / Pending</div><div class="stat-value" id="statPending">0</div></div>
+        <div class="stat-card"><div class="stat-label">Preparing</div><div class="stat-value" id="statPreparing">0</div></div>
+        <div class="stat-card"><div class="stat-label">Delivered</div><div class="stat-value" id="statDelivered">0</div></div>
+    </div>
+
+    <div class="panel">
+        <h3 style="margin-bottom:14px;">Customer Orders</h3>
+        <div style="overflow-x:auto;">
+            <table>
+                <thead>
+                    <tr><th>Order ID</th><th>Customer</th><th>Area & Route</th><th>Total</th><th>Rider</th><th>Status</th><th>Update</th></tr>
+                </thead>
+                <tbody id="ordersTableBody"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="grid-3" style="grid-template-columns: 1fr 1fr;">
+        <div class="panel">
+            <h3 style="margin-bottom:12px;">Delivery Riders</h3>
+            <table>
+                <thead><tr><th>Name</th><th>Vehicle</th><th>Area</th><th>Status</th></tr></thead>
+                <tbody id="ridersTableBody"></tbody>
+            </table>
+        </div>
+
+        <form class="panel" id="addFoodForm" style="display:flex;flex-direction:column;gap:10px;">
+            <h3>Add New Food Item</h3>
+            <select id="foodRestId" class="input">
+                <option value="1">Karachi Biryani House</option>
+                <option value="2">Burger Hub</option>
+                <option value="3">Karahi Darbar</option>
+                <option value="4">Pizza Point</option>
+                <option value="5">Shawarma & Wrap Co.</option>
+            </select>
+            <input type="text" id="foodName" class="input" placeholder="Food Name" required>
+            <input type="text" id="foodCat" class="input" placeholder="Category (e.g. BBQ, Pizza)" required>
+            <input type="number" id="foodPrice" class="input" placeholder="Price (PKR)" required min="50">
+            <input type="text" id="foodDesc" class="input" placeholder="Short description" required>
+            <button type="submit" class="btn btn-primary btn-sm">Add Food Item</button>
+            <div id="adminFoodMsg" style="font-weight:600;color:var(--success);"></div>
+        </form>
+    </div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

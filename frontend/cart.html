@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | FoodFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <div class="container nav-inner">
+        <a href="index.html" class="logo">foodflow<span>.</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="tracking.html">Track Order</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+        <a href="cart.html" class="btn btn-primary btn-sm">Cart (<span class="cart-count">0</span>)</a>
+    </div>
+</header>
+
+<main class="container section">
+    <div class="section-header">
+        <div>
+            <h2>Your Shopping Cart</h2>
+            <p>Managed with LinkedList & Undo Stack</p>
+        </div>
+        <button class="btn btn-outline btn-sm" id="undoCartBtn">↶ Undo Last Action (Stack)</button>
+    </div>
+
+    <div class="panel" id="cartItemsContainer"></div>
+
+    <div class="panel">
+        <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; align-items:center;">
+            <div>
+                <div>Subtotal: <strong id="cartSubtotal">PKR 0</strong></div>
+                <div>Your Budget: <strong id="cartBudget">No limit</strong></div>
+                <div id="budgetStatus" style="margin-top:4px; font-weight:700;"></div>
+            </div>
+            <a href="checkout.html" id="proceedCheckoutBtn" class="btn btn-primary">Proceed to Checkout →</a>
+        </div>
+    </div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
